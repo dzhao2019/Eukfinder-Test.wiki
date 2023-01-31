@@ -4,7 +4,7 @@ We aren't really that good at making wikis (yet). This said, we have compiled a 
 
 1. Read Preparation Step
 
-[Example shell](https://github.com/dzhao2019/eukfindertest/wiki/Read-Preparation-Step)
+   [Example shell](https://github.com/dzhao2019/eukfindertest/wiki/Read-Preparation-Step)
 
 2. Run Eukfinder for Illumina short reads
 
