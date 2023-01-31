@@ -6,3 +6,4 @@ Here is a series of tutorials on several aspects of Eukfinder.
 ### 2. Run Eukfinder for Illumina short reads
 [Example shell](https://github.com/dzhao2019/eukfindertest/wiki/Run-Eukfinder-for-Illumina-short-reads)
 ### 3. Run Eukfinder for Long reads or MAGs
+[Example shell](https://github.com/dzhao2019/eukfindertest/wiki/Run-Eukfinder-for-Long-reads-or-MAGs)
