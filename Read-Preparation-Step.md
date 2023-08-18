@@ -1,12 +1,12 @@
 ## usage: 
 
-Eukfinder read_prep [-h] --r1 R1 --r2 R2 -n THREADS -i ILLUMINA_CLIP
+        Eukfinder read_prep [-h] --r1 R1 --r2 R2 -n THREADS -i ILLUMINA_CLIP
 
-                           --hcrop HCROP -l LEADING_TRIM -t TRAIL_TRIM --wsize
+                                 --hcrop HCROP -l LEADING_TRIM -t TRAIL_TRIM --wsize WSIZE
 
-                           WSIZE --qscore QSCORE --mlen MLEN --mhlen MHLEN
+                                 --qscore QSCORE --mlen MLEN --mhlen MHLEN
 
-                           --hg HG -o OUT_NAME --cdb CDB
+                                 --hg HG -o OUT_NAME --cdb CDB
 
 
 optional arguments:
