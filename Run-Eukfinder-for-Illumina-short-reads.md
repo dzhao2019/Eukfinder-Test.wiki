@@ -1,5 +1,13 @@
 ## usage
-<p>&nbsp; &nbsp; Eukfinder short_seqs [-h] --r1 R1 --r2 R2 --un UN -o OUT_NAME -n</p><p>&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; NUMBER_OF_THREADS -z NUMBER_OF_CHUNKS -t</p><p>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE -p PLAST_DATABASE -m PLAST_ID_MAP</p><p>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [-p2 ANCILLARY_PLAST_DATABASE]</p><p>&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [-m2 ANCILLARY_PLAST_ID_MAP]</p><p>&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [--force-pdb FORCE_PDB] -a ACC2TAX_DATABASE --cdb</p><p>&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; CDB -e E_VALUE --pid PID --cov COV --max_m MAX_M</p><p>&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; --mhlen MHLEN --pclass PCLASS --uclass UCLASS</p>
+     Eukfinder short_seqs [-h] --r1 R1 --r2 R2 --un UN -o OUT_NAME -n
+                                 NUMBER_OF_THREADS -z NUMBER_OF_CHUNKS -t
+                                 TAXONOMY_UPDATE -p PLAST_DATABASE -m PLAST_ID_MAP
+                                 [-p2 ANCILLARY_PLAST_DATABASE]
+                                 [-m2 ANCILLARY_PLAST_ID_MAP]
+                                 [--force-pdb FORCE_PDB] -a ACC2TAX_DATABASE --cdb
+                                 CDB -e E_VALUE --pid PID --cov COV --max_m MAX_M
+                                 --mhlen MHLEN --pclass PCLASS --uclass UCLASS
+
 
 ### optional arguments
 <p>&nbsp; -h, --help&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; show this help message and exit</p>
