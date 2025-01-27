@@ -14,11 +14,13 @@ Table of Contents
 Introduction
 ============
 
-A bioinformatics tool designed to enable rapid recovery of high-quality draft genomes of microbial eukaryotes from various environmental metagenomic samples.
+Eukfinder is designed for the classification of eukaryotic sequences in metagenomic data. It processes Illumina short reads (Eukfinder_short) and assemblies/long-read data (Eukfinder_long) through automated classification steps. Users can also apply an additional manual binning workflow to refine nuclear and mitochondrial genomes.
 
-reference-independent and cultivation-free
-separate reads or contigs into five groups: Bacteria, Archaeal, Eukaryotic, Viral, and Unknown.
-generate a fasta file with Euk and unknown contigs for binning
+Features:
+- reference-independent and cultivation-free
+- separate reads or contigs into five groups: Bacteria, Archaeal, Eukaryotic, Viral, and Unknown.
+- generate a fasta file with Euk and unknown contigs for binning
+
 
 
 System Requirements
