@@ -1,6 +1,6 @@
 # ABOUT Eukfinder
 
-A bioinformatics tool designed to enable rapid recovery of high-quality draft genomes of microbial eukaryotes from various environmental metagenomic samples.
+Eukfinder is a bioinformatics pipeline designed to identify potential eukaryotic sequences from WGS metagenomic data. It includes a workflow for short-read and long-read classification, enabling the recovery of potential eukaryotic sequences.
 
 - reference-independent and cultivation-free
 - separate reads or contigs into five groups: Bacteria, Archaeal, Eukaryotic, Viral, and Unknown.
