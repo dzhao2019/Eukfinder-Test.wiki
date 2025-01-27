@@ -1,10 +1,10 @@
-Welcome to the Kraken 2 Wiki Page. 
+Welcome to the Eukfinder Wiki Page. 
 
 # Table of Contents 
-1. [About Eukfinder]
-2. [Manual]
-3. [FAQ]
-4. [Related tools]
+1. [About Eukfinder](https://github.com/dzhao2019/Eukfinder-Test/wiki/About-Eukfinder)
+2. [Manual](https://github.com/dzhao2019/Eukfinder-Test/wiki/Manual)
+3. [FAQ](https://github.com/dzhao2019/Eukfinder-Test/wiki/FAQ)
+4. [Related tools](https://github.com/dzhao2019/Eukfinder-Test/wiki/Related-tools)
 
 # PUBLICATIONS
 The Eukfinder paper has been published in bioRxiv as of December, 2023:[Eukfinder: a pipeline to retrieve microbial eukaryote genomes from metagenomic sequencing data](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1891-0)
