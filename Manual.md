@@ -43,8 +43,54 @@ System Requirements
 Installation
 ============
 
-To begin using Eukfinder, you will first need to install it, and then
-either download or create a database.
+To begin using Eukfinder, you will first need to install it, and then either download or create a database.
+
+**Anaconda or miniconda required**
+
+Anaconda or Miniconda must be installed to run this script.
+
+If you don’t already have Anaconda or Miniconda installed, you can follow these links to download and install them:
+
+- Anaconda Download: [Anaconda](https://www.anaconda.com/products/distribution)
+- Miniconda Download: [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
+
+### 1. Created environment and install eukfinder
+
+```sh
+conda create -n eukfinder -c bioconda eukfinder
+```
+
+### 2. Download or build databases
+ 
+  Default reference databases can be downloaded from [Eukfinder Databases](https://perun.biochem.dal.ca/Eukfinder/)
+- Plast Database
+- Centrifuge Database
+- acc2tax Database 
+- Human Genome for read decontamination
+- Read Adapters for Illumina sequencing
+
+```shell
+./download_db.sh
+```
+
+ Users can flexibly customize the reference data (see [here](https://github.com/dzhao2019/eukfindertest/wiki/Build-a-customized-reference-database))
+ 
+### 3. (!) Activate eukfinder environment before running the command
+
+**If you have Conda 4.4 or later:**
+
+```shell
+conda init
+conda activate eukfinder
+```
+After this, you can run Eukfinder commands.
+
+**If you have Conda prior to 4.4:**
+
+```shell
+source activate eukfinder
+```
+Then run Eukfinder as usual.
 
 
 Eukfinder Databases
@@ -59,11 +105,41 @@ Standard Eukfinder Database
 
 Classification
 ==============
-Read-Preparation-Step
 
-Run-Eukfinder-for-Illumina-short-reads
+**eukfinder read_prep**
 
-Run-Eukfinder-for-Long-reads-or-MAGs
+Run Trimmomatic to remove low-quality reads, and adaptors
+
+Run Bowtie2 to remove host reads
+
+Run Centrifuge for the first round of classification
+
+
+    eukfinder read_prep [-h] --r1 R1 --r2 R2 -n THREADS -i ILLUMINA_CLIP
+                               --hcrop HCROP -l LEADING_TRIM -t TRAIL_TRIM --wsize
+                               WSIZE --qscore QSCORE --mlen MLEN --hg HG -o
+                               OUT_NAME --cdb CDB
+
+  
+**eukfinder short_seqs**
+
+    eukfinder short_seqs [-h] --r1 R1 --r2 R2 --un UN -o OUT_NAME -n
+                            NUMBER_OF_THREADS -z NUMBER_OF_CHUNKS -t
+                            TAXONOMY_UPDATE -p PLAST_DATABASE -m PLAST_ID_MAP
+                            [-p2 ANCILLARY_PLAST_DATABASE]
+                            [-m2 ANCILLARY_PLAST_ID_MAP]
+                            [--force-pdb FORCE_PDB] -a ACC2TAX_DATABASE --cdb
+                            CDB -e E_VALUE --pid PID --cov COV --max_m MAX_M
+                            --mhlen MHLEN --pclass PCLASS --uclass UCLASS
+
+
+**eukfinder long_seqs**
+
+    eukfinder long_seqs [-h] -l LONG_SEQS -o OUT_NAME --mhlen MHLEN --cdb
+                           CDB -n NUMBER_OF_THREADS -z NUMBER_OF_CHUNKS -t
+                           TAXONOMY_UPDATE -p PLAST_DATABASE -m PLAST_ID_MAP
+                           -a ACC2TAX_DATABASE -e E_VALUE --pid PID --cov COV
+
 
 Output Formats
 ==============
